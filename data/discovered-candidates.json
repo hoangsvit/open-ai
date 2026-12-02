@@ -27,6 +27,12 @@
       "review_status": "pending_review"
     },
     {
+      "title": "Claiming ChatGPT Business winback credits Eligible recipients of a ChatGPT Business winback offer can receive workspace usage credits for qualifying paid seats.",
+      "url": "https://help.openai.com/en/articles/20001640-claiming-chatgpt-business-winback-credits",
+      "discovered_from": "https://help.openai.com/en/?q=chatgpt+student+offer",
+      "review_status": "pending_review"
+    },
+    {
       "title": "Getting ChatGPT Business credits on an eligible Lenovo PC Learn how to claim promotional workspace credits on an eligible Lenovo Windows PC that came with ChatGPT preinstalled.",
       "url": "https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc",
       "discovered_from": "https://help.openai.com/en/?q=chatgpt+student+offer",
