@@ -51,6 +51,12 @@
       "review_status": "pending_review"
     },
     {
+      "title": "OpenAI for Nonprofits Learn about discounted ChatGPT Business and Enterprise plans for eligible nonprofits, including verification and application requirements.",
+      "url": "https://help.openai.com/en/articles/9359041-openai-for-nonprofits",
+      "discovered_from": "https://help.openai.com/en/?q=chatgpt+student+offer",
+      "review_status": "pending_review"
+    },
+    {
       "title": "ChatGPT Plus for veterans and servicemembers",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
       "discovered_from": "https://openai.com/news/rss.xml",
